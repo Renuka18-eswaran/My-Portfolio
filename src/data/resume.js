@@ -1,40 +1,76 @@
+
 export const profile = {
   name: "Renuka E",
+
   title: "Aspiring Software Engineer | Java Developer",
+
   location: "Thiruchengode, Namakkal, Tamil Nadu",
+
   email: "renukaeswaran18@gmail.com",
+
   phone: "+91 6374226658",
 
   github: "https://github.com/Renuka18-eswaran",
+
   githubLabel: "github.com/Renuka18-eswaran",
 
   linkedin:
     "https://linkedin.com/in/renuka-eswaran-723739322",
+
   linkedinLabel:
     "linkedin.com/in/renuka-eswaran-723739322",
 
+  // HOME CONTENT
+  homeIntro:
+    "Code. Create. Innovate.",
+
+  homeDescription:
+    "Passionate about turning ideas into code and building meaningful software solutions. Exploring Java, Spring Boot, Python, and React.js to create practical applications, solve problems, and grow as a software developer.",
+
+  // ABOUT CONTENT
   summary:
-    "Motivated Software Engineer with hands-on experience developing backend applications using Java, Spring Boot, Python, React.js, REST APIs, and PostgreSQL. Skilled in building and testing REST APIs, integrating frontend and backend components, and working with relational databases. Quick to learn new technologies, with a strong foundation in problem-solving and software development lifecycle practices. Seeking to contribute as a Software Engineer or Java Developer while growing in a collaborative development environment.",
+    "I'm Renuka E, an aspiring Software Engineer passionate about coding, problem-solving, and building technology-driven solutions. I enjoy transforming ideas into functional applications and exploring how software works behind the scenes. My journey involves learning programming concepts, experimenting with technologies, and developing practical projects. I believe every challenge is an opportunity to learn, improve, and grow. My goal is to become a skilled software developer and contribute to innovative projects that make a difference.",
+
+  aboutHighlights: [
+    {
+      label: "Passion for Coding",
+      detail:
+        "Enjoy writing code, exploring programming concepts, and turning ideas into working applications.",
+    },
+    {
+      label: "Building Solutions",
+      detail:
+        "Interested in developing practical applications and solving real-world problems through technology.",
+    },
+    {
+      label: "Continuous Learning",
+      detail:
+        "Always curious to explore new technologies, tools, and development practices.",
+    },
+    {
+      label: "Growing as a Developer",
+      detail:
+        "Improving technical knowledge, problem-solving abilities, and practical development skills.",
+    },
+  ],
 
   resumeFile: "/Renuka-Resume.pdf",
+
   photo: "/profile.jpg",
 };
 
 export const summaryHighlights = [
   {
-    label: "Backend focus",
-    detail:
-      "Java, Spring Boot & REST APIs for core platform features",
+    label: "Programming Languages",
+    detail: "Java, Python and C",
   },
   {
-    label: "Full-stack range",
-    detail:
-      "React.js frontends integrated with PostgreSQL-backed services",
+    label: "Frameworks & Technologies",
+    detail: "Spring Boot, RESTful APIs and React.js",
   },
   {
-    label: "Builder's mindset",
-    detail:
-      "Quick to learn new technologies, strong SDLC & problem-solving foundation",
+    label: "Technical Strengths",
+    detail: "OOP, CRUD Operations and API Integration",
   },
 ];
 
@@ -45,16 +81,19 @@ export const summaryHighlights = [
 export const skills = [
   {
     category: "Programming Languages",
-    items: ["Java", "Python", "C"],
+    items: [
+      "Java",
+      "Python",
+      "C",
+    ],
   },
 
   {
     category: "Frameworks & Technologies",
     items: [
       "Spring Boot",
-      "REST APIs",
+      "RESTful APIs",
       "React.js",
-      "PostgreSQL",
     ],
   },
 
@@ -63,40 +102,35 @@ export const skills = [
     items: [
       "Git",
       "GitHub",
-      "Eclipse",
-      "VS Code",
+      "Eclipse IDE",
+      "Visual Studio Code",
       "Postman",
+      "PostgreSQL",
     ],
   },
 
   {
-    category: "AI & Generative AI",
+    category: "Technical Concepts",
     items: [
-      "AI Prompting",
+      "Object-Oriented Programming (OOP)",
+      "CRUD Operations",
+      "API Integration",
+    ],
+  },
+
+  {
+    category: "AI Technologies",
+    items: [
       "Prompt Engineering",
       "Generative AI Tools",
-      "AI-Assisted Development",
-      "AI Content Generation",
-      "LLM Tools",
-    ],
-  },
-
-  {
-    category: "Technical Strengths",
-    items: [
-      "Problem Solving",
-      "Debugging",
-      "API Development",
-      "Database Design",
-      "SDLC",
-      "Version Control (Git)",
     ],
   },
 
   {
     category: "Soft Skills",
     items: [
-      "Self-Learner",
+      "Self-Learning",
+      "Problem-Solving",
       "Logical Thinking",
       "Adaptability",
       "Team Collaboration",
@@ -106,6 +140,7 @@ export const skills = [
 
 /* =========================================================
    INTERNSHIP
+   EXISTING CONTENT - UNCHANGED
    ========================================================= */
 
 export const experience = [
@@ -149,6 +184,7 @@ export const experience = [
 
 /* =========================================================
    PROJECTS
+   EXISTING CONTENT - UNCHANGED
    ========================================================= */
 
 export const projects = [
@@ -220,14 +256,14 @@ export const projects = [
 export const education = [
   {
     degree:
-      "Bachelor of Engineering (B.E.) — Electronics and Communication Engineering",
+      "Bachelor of Engineering – Electronics and Communication Engineering",
 
     institution:
       "AVS Engineering College, Salem",
 
-    period: "2023 – 2027",
+    period: "2023–2027",
 
-    detail: "84% (up to V Semester)",
+    detail: "CGPA: 8.36 (up to VI Semester)",
   },
 
   {
@@ -237,19 +273,19 @@ export const education = [
     institution:
       "Government Girls Higher Secondary School, Thiruchengode",
 
-    period: "2022 – 2023",
+    period: "2022–2023",
 
-    detail: "82%",
+    detail: "Percentage: 82%",
   },
 ];
 
 /* =========================================================
-   CERTIFICATIONS
+   CERTIFICATIONS & TRAININGS
    ========================================================= */
 
 export const certifications = [
   {
-    name: "Programming in Java",
+    name: "Java Programming",
     issuer: "New Leaf Ins Pvt Ltd",
   },
 
@@ -259,8 +295,19 @@ export const certifications = [
   },
 
   {
-    name: "Generative AI Tools Workshop",
-    issuer: "Be10x",
+    name: "Generative AI Workshop",
+    issuer: "Gen-AI Tech Networks",
+  },
+
+  {
+    name: "UI Development Training",
+    issuer: "ICT Academy",
+  },
+
+  {
+    name:
+      "Introduction to Industry 4.0 and Industrial Internet of Things",
+    issuer: "NPTEL (Elite, 73%)",
   },
 ];
 
