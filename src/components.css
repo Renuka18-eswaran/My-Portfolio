@@ -8100,24 +8100,3 @@
     transition: none;
   }
 }
-
-/* =========================================================
-   HERO — PHONE FIX
-   Keep this at the very end of the file
-   ========================================================= */
-
-@media (max-width: 560px) {
-  .hero__floating-card,
-  .hero__mini-card,
-  .hero__orbit-label {
-    display: none;
-  }
-
-  .hero__visual {
-    min-height: 420px;
-  }
-
-  .hero__photo-card {
-    width: 80%;
-  }
-}
